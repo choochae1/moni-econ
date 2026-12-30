@@ -1,6 +1,8 @@
-# 모니의 경제상식
+# 모니의 경제상식 (토스 미니앱)
 
 어려운 경제 용어를 생활 속 예시와 퀴즈로 쉽게 배우는 앱인토스(토스 미니앱)용 웹앱이에요.
+
+🔗 **[웹에서 체험하기](https://choochae1.github.io/moni-econ/)** (진동과 토스 공유 창은 토스 앱에서만 동작해요)
 
 <p>
   <img src="store/screenshot-1-home.png" width="240" alt="오늘의 용어와 퀴즈가 있는 홈 화면">
@@ -39,6 +41,7 @@ npm run dev
 |---|---|
 | `npm run check` | 용어 데이터 검사 |
 | `npm run build` | 검사, 타입 체크, 앱인토스 번들(`.ait`) 만들기 |
+| `npm run build:web` | 브라우저 체험용 빌드를 `dist-web`에 만들기 (`gh-pages` 브랜치로 배포) |
 | `npm run lint` | oxlint 검사 |
 
 ## 폴더 구조

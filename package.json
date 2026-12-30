@@ -7,6 +7,7 @@
     "dev": "vite --port 3030 --strictPort",
     "check": "node scripts/check-terms.ts",
     "build": "npm run check && tsc -b && vite build && ait build",
+    "build:web": "npm run check && tsc -b && vite build --base=./ --outDir dist-web",
     "build:pickle": "npm run check && tsc -b && vite build --config vite.pickle.config.ts",
     "lint": "oxlint"
   },
