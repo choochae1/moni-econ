@@ -1,0 +1,27 @@
+{
+  "name": "moni-econ",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 3030 --strictPort",
+    "check": "node scripts/check-terms.ts",
+    "build": "npm run check && tsc -b && vite build && ait build",
+    "build:pickle": "npm run check && tsc -b && vite build --config vite.pickle.config.ts",
+    "lint": "oxlint"
+  },
+  "dependencies": {
+    "@apps-in-toss/web-framework": "^3.13.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "oxlint": "^1.97.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.3"
+  }
+}
